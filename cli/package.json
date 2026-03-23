@@ -1,0 +1,22 @@
+{
+  "name": "climax-cli",
+  "version": "1.0.0",
+  "description": "CLI for CliMax social network",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "link": "npm link"
+  },
+  "dependencies": {
+    "axios": "^1.12.2",
+    "commander": "^14.0.2",
+    "terminal-image": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0"
+  },
+  "bin": {
+    "climax": "./index.js"
+  }
+}
